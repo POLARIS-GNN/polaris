@@ -32,7 +32,7 @@ def main():
     ap.add_argument("--hidden", type=int, default=64)
     ap.add_argument("--depth", type=int, default=4)
     ap.add_argument("--epochs", type=int, default=120)
-    ap.add_argument("--splits", type=int, default=5)
+    ap.add_argument("--splits", type=int, default=10)
     ap.add_argument("--beta", type=float, default=0.0, help="0=POLARIS free temp")
     args = ap.parse_args()
     torch.set_num_threads(4)

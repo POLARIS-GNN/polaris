@@ -27,13 +27,13 @@ else:  # no LaTeX: same figure with matplotlib's own text (TrueType fonts)
     matplotlib.rcParams.update({"pdf.fonttype": 42, "mathtext.fontset": "cm",
                                 "font.family": "serif"})
 
-# (dataset, edge homophily eta, normalised aggregation entropy H_i/log|N~(i)|)
+# (dataset, edge homophily eta, normalised aggregation entropy: mean H_i / mean log|N~(i)|)
 # means from results/main/entropy_vs_homophily.txt
 DATA = [
-    ("Texas",     0.108, 0.904),
-    ("Cornell",   0.131, 0.843),
-    ("Wisconsin", 0.196, 0.933),
-    ("Actor",     0.219, 0.993),
+    ("Texas",     0.108, 0.888),
+    ("Cornell",   0.131, 0.862),
+    ("Wisconsin", 0.196, 0.909),
+    ("Actor",     0.219, 0.989),
     ("Citeseer",  0.736, 0.996),
     ("Pubmed",    0.802, 1.000),
     ("Cora",      0.810, 0.996),
@@ -95,7 +95,7 @@ def main():
                     arrowprops=arrow)
 
     ax.set_xlabel(r"edge homophily $\eta$", fontsize=FS, labelpad=1)
-    ax.set_ylabel(r"$H_i/\log|\tilde{\mathcal{N}}(i)|$", fontsize=FS, labelpad=2)
+    ax.set_ylabel(r"normalised entropy", fontsize=FS, labelpad=2)
     ax.set_xlim(0.0, 0.88)
     ax.set_ylim(0.80, 1.045)
     ax.set_yticks([0.85, 0.90, 0.95, 1.00])
