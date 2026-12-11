@@ -1,0 +1,8 @@
+Computational overhead | Actor: 7600 nodes, 30019 edges, depth 4, hidden 64, device=cpu
+
+     model      params    ms/epoch    ms/fwd
+       GCN       68357      110.17     44.12
+       GAT      373263      688.60    235.93
+     FAGCN       60166      532.87     68.07
+ POLARIS-U      106069      326.63     89.13
+   POLARIS      106585      563.76    112.40
