@@ -144,7 +144,7 @@ Attention diagnostics at inference (mean over layers and splits): self-loop mass
 | nobias_s | Actor | 0.510 | -0.001 | 0.993 | 2.12 | 0.52 | +0.06 | +0.07 | +0.06 |
 | nobias_s | Cora | 0.274 | +0.000 | 0.987 | 2.09 | 0.47 | +0.59 | +0.61 | +0.64 |
 
-## Selectivity condition (Proposition 3; Supp. Table S26)
+## Selectivity condition (Proposition 3; Supp. Table S27)
 
 Gain of learned over uniform attention, and the measured condition on the trained models: Cov_α(same class, logit) over real neighbours (sign), fraction of nodes where it is positive, and the probability that attention ranks a same-class neighbour above a different-class one (0.5 = no class information).
 
@@ -291,7 +291,7 @@ Layer norms, Wisconsin (mean over splits): max over layers of ||H^(l)||_inf, max
 | polaris_u | 32 | 0.767 | 4.15 | 0.018 | 1.00 | 0.0623 |
 | polaris_u | 64 | 0.354 | 4.28 | 0.016 | 1.00 | 0.0529 |
 
-## Synthetic contextual SBMs (Supp. Table S27)
+## Synthetic contextual SBMs (Supp. Table S26)
 
 **mean degree 5, depth 2**
 
@@ -364,7 +364,7 @@ Each method with its own tuned settings; mean ± std over 3 seeds of the mean ov
 | Tuned (3 seeds × 10 splits) | Texas acc | Texas ECE ↓ | Wisconsin acc | Wisconsin ECE ↓ |
 |---|---|---|---|---|
 | POLARIS | 83.2 ± 1.6 | 12.3 ± 1.0 | 86.3 ± 0.8 | 11.3 ± 1.0 |
-| GGCN | 83.9 ± 0.7 | 13.5 ± 0.0 | 86.0 | 10.6 ± 1.0 |
+| GGCN | 83.9 ± 0.7 | 13.5 ± 0.0 | 86.0 ± 0.3 | 10.6 ± 1.0 |
 | GloGNN | 81.3 ± 1.6 | 14.3 ± 2.0 | 85.8 ± 1.2 | 11.0 ± 1.0 |
 | ACM-GCN+ (authors' settings) | 84.1 ± 0.6 | 12.1 ± 0.4 | 85.6 ± 0.4 | 10.3 ± 0.8 |
 | LRGNN (authors' settings) | 88.9 ± 0.4 | 13.4 ± 0.5 | 82.8 ± 1.4 | 13.4 ± 0.4 |

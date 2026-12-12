@@ -40,7 +40,7 @@ def main():
     data0, nf, ncls = load_dataset(args.dataset, split=0)
     print(f"Depth robustness | {args.dataset}, hidden {args.hidden}, "
           f"{args.splits} Geom-GCN splits\n", flush=True)
-    print(f"{'depth':>6}" + "".join(f"{m:>9}" for m in MODELS), flush=True)
+    print(f"{'depth':>6}" + "".join(f"{m:>10}" for m in MODELS), flush=True)
 
     table = {}
     for L in args.depths:
@@ -55,7 +55,7 @@ def main():
                 accs.append(r["acc"])
             row[name] = (float(np.mean(accs)), float(np.std(accs)))
         table[L] = row
-        print(f"{L:>6}" + "".join(f"{row[m][0]*100:>9.1f}" for m in MODELS), flush=True)
+        print(f"{L:>6}" + "".join(f"{row[m][0]*100:>10.1f}" for m in MODELS), flush=True)
 
     if args.latex:
         print("\n% --- LaTeX depth table body ---", flush=True)

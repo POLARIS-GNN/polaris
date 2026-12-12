@@ -11,3 +11,4 @@ dist/
 *.pt
 *.log
 
+/external_baselines/

@@ -28,4 +28,4 @@ __all__ = [
     "mean_aggregation_entropy",
 ]
 
-__version__ = "0.1.0"
+__version__ = "1.0.0"

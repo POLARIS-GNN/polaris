@@ -9,7 +9,7 @@ By degree:
 | bin | n | POLARIS | POLARIS-U | POLARIS - POLARIS-U | p (split permutation) |
 |---|---|---|---|---|---|
 | 1-2 | 251 | 83.7 | 81.3 | +2.4 | 0.258 |
-| 3-4 | 76 | 86.8 | 65.8 | +21.1 | 0.008 |
+| 3-4 | 76 | 86.8 | 65.8 | +21.0 | 0.008 |
 | >=5 | 43 | 53.5 | 25.6 | +27.9 | 0.016 |
 
 By local homophily (degree >= 1):
@@ -27,7 +27,7 @@ By degree:
 | bin | n | POLARIS | POLARIS-U | POLARIS - POLARIS-U | p (split permutation) |
 |---|---|---|---|---|---|
 | 1-2 | 265 | 87.9 | 81.1 | +6.8 | 0.008 |
-| 3-4 | 144 | 83.3 | 78.5 | +4.9 | 0.375 |
+| 3-4 | 144 | 83.3 | 78.5 | +4.8 | 0.375 |
 | >=5 | 101 | 76.2 | 59.4 | +16.8 | 0.006 |
 
 By local homophily (degree >= 1):
@@ -44,8 +44,8 @@ By degree:
 
 | bin | n | POLARIS | POLARIS-U | POLARIS - POLARIS-U | p (split permutation) |
 |---|---|---|---|---|---|
-| 1-2 | 252 | 80.2 | 69.0 | +11.1 | 0.012 |
-| 3-4 | 71 | 78.9 | 56.3 | +22.5 | 0.008 |
+| 1-2 | 252 | 80.2 | 69.0 | +11.2 | 0.012 |
+| 3-4 | 71 | 78.9 | 56.3 | +22.6 | 0.008 |
 | >=5 | 47 | 53.2 | 36.2 | +17.0 | 0.062 |
 
 By local homophily (degree >= 1):
@@ -71,7 +71,7 @@ By local homophily (degree >= 1):
 | bin | n | POLARIS | POLARIS-U | POLARIS - POLARIS-U | p (split permutation) |
 |---|---|---|---|---|---|
 | h_i=0 | 6196 | 33.1 | 30.4 | +2.7 | 0.008 |
-| 0<h_i<0.5 | 6492 | 36.2 | 34.5 | +1.8 | 0.014 |
+| 0<h_i<0.5 | 6492 | 36.2 | 34.5 | +1.7 | 0.014 |
 | h_i>=0.5 | 2512 | 38.8 | 40.8 | -2.0 | 0.119 |
 
 ## Cora (test nodes: mean degree 3.7, median 3)
@@ -80,9 +80,9 @@ By degree:
 
 | bin | n | POLARIS | POLARIS-U | POLARIS - POLARIS-U | p (split permutation) |
 |---|---|---|---|---|---|
-| 1-2 | 4000 | 65.8 | 74.2 | -8.5 | 0.002 |
+| 1-2 | 4000 | 65.8 | 74.2 | -8.4 | 0.002 |
 | 3-4 | 3480 | 71.4 | 83.4 | -12.0 | 0.002 |
-| >=5 | 2520 | 74.8 | 83.2 | -8.5 | 0.004 |
+| >=5 | 2520 | 74.8 | 83.2 | -8.4 | 0.004 |
 
 By local homophily (degree >= 1):
 
@@ -99,7 +99,7 @@ By degree:
 | bin | n | POLARIS | POLARIS-U | POLARIS - POLARIS-U | p (split permutation) |
 |---|---|---|---|---|---|
 | 1-2 | 23618 | 79.7 | 81.0 | -1.3 | 0.014 |
-| 3-4 | 28877 | 70.3 | 72.5 | -2.1 | 0.002 |
+| 3-4 | 28877 | 70.3 | 72.5 | -2.2 | 0.002 |
 | >=5 | 4165 | 43.8 | 45.7 | -1.9 | 0.070 |
 
 By local homophily (degree >= 1):
@@ -116,13 +116,13 @@ By degree:
 
 | bin | n | POLARIS | POLARIS-U | POLARIS - POLARIS-U | p (split permutation) |
 |---|---|---|---|---|---|
-| >=5 | 61230 | 40.8 | 42.0 | -1.1 | 0.002 |
+| >=5 | 61230 | 40.8 | 42.0 | -1.2 | 0.002 |
 
 By local homophily (degree >= 1):
 
 | bin | n | POLARIS | POLARIS-U | POLARIS - POLARIS-U | p (split permutation) |
 |---|---|---|---|---|---|
-| h_i=0 | 9904 | 14.0 | 13.1 | +0.8 | 0.002 |
+| h_i=0 | 9904 | 14.0 | 13.1 | +0.9 | 0.002 |
 | 0<h_i<0.5 | 30266 | 35.4 | 36.1 | -0.7 | 0.002 |
 | h_i>=0.5 | 21060 | 61.4 | 64.0 | -2.6 | 0.002 |
 
@@ -133,7 +133,7 @@ By degree:
 | bin | n | POLARIS | POLARIS-U | POLARIS - POLARIS-U | p (split permutation) |
 |---|---|---|---|---|---|
 | 3-4 | 14 | 100.0 | 100.0 | +0.0 | 1.000 |
-| >=5 | 24986 | 82.4 | 81.1 | +1.4 | 0.002 |
+| >=5 | 24986 | 82.4 | 81.1 | +1.3 | 0.002 |
 
 By local homophily (degree >= 1):
 

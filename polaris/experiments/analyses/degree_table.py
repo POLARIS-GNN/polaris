@@ -57,7 +57,7 @@ for d in DATASETS:
         a, b = 100 * cs[m].mean(), 100 * cu[m].mean()
         name = SHORT.get(d, d) if first else ""
         first = False
-        rows.append(f"{name} & {lab} & {n} & {a:.1f} & {b:.1f} & ${a - b:+.1f}$ & {fmt_p(split_sign_flip_p(ids[m], cs[m], cu[m]))} \\\\")
+        rows.append(f"{name} & {lab} & {n} & {a:.1f} & {b:.1f} & ${float(f'{a:.1f}') - float(f'{b:.1f}'):+.1f}$ & {fmt_p(split_sign_flip_p(ids[m], cs[m], cu[m]))} \\\\")
     rows.append("\\midrule")
 rows = rows[:-1]
 print("\n".join(rows))

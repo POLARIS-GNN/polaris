@@ -1,5 +1,5 @@
 Cora (public split, split 0), depth 4, hidden 64, 120 epochs
- POLARIS-U 0.808
+ POLARIS-U 0.804
  POLARIS-E 0.728
    POLARIS 0.684
 POLARIS-SE 0.616

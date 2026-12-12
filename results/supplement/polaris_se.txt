@@ -1,8 +1,8 @@
 POLARIS-SE ablation | depth 4, hidden 64, 10 Geom-GCN splits
 
-   dataset POLARIS-U POLARIS-E   POLARISPOLARIS-SE
-     Texas      71.6      68.6      80.8      75.9
- Wisconsin      76.1      76.7      84.3      81.2
-   Cornell      62.4      62.7      76.5      72.2
-     Actor      33.9      33.7      35.4      35.2
-      mean      61.0      60.4      69.3      66.1
+   dataset  POLARIS-U  POLARIS-E    POLARIS POLARIS-SE
+     Texas       71.6       68.6       80.8       75.9
+ Wisconsin       76.1       76.7       84.7       81.2
+   Cornell       62.4       62.7       75.9       72.2
+     Actor       33.9       33.7       35.4       35.2
+      mean       61.0       60.4       69.2       66.1

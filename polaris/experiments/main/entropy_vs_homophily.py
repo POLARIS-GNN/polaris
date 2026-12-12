@@ -2,7 +2,7 @@
 """Attention entropy against edge homophily (Figure 2). For each graph, trains POLARIS
 with a free temperature and reports the edge homophily h, the mean attention entropy
 H_i at inference, H_i normalised by log|N~(i)|, the learned temperature (mean over
-layers) and the accuracy. The figure itself is drawn by plot_entropy_vs_homophily.py.
+layers). The figure itself is drawn by plot_entropy_vs_homophily.py.
 
     python -m polaris.experiments.main.entropy_vs_homophily > results/main/entropy_vs_homophily.txt
 """
@@ -40,7 +40,7 @@ def main():
     print(f"Mechanism probe | depth {args.depth}, hidden {args.hidden}, "
           f"beta {args.beta}\n", flush=True)
     print(f"{'dataset':<10}{'h':>7}{'ceil':>7}{'H_i':>9}{'H_i/ceil':>10}"
-          f"{'tau':>7}{'acc':>8}", flush=True)
+          f"{'tau':>7}", flush=True)
 
     rows = []
     for dname in DATASETS:
@@ -59,7 +59,7 @@ def main():
         H, tau, acc = np.mean(Hs), np.mean(taus), np.mean(accs)
         rows.append((dname, h, ceil, H, H / ceil, tau, acc))
         print(f"{dname:<10}{h:>7.3f}{ceil:>7.3f}{H:>9.3f}{H/ceil:>10.3f}"
-              f"{tau:>7.3f}{acc:>8.3f}", flush=True)
+              f"{tau:>7.3f}", flush=True)
 
     # correlation: does normalised entropy rise with homophily?
     hs = np.array([r[1] for r in rows])
@@ -69,7 +69,8 @@ def main():
         print(f"\nPearson corr( homophily h , normalised H_i/ceil ) = {c:+.3f}",
               flush=True)
         print("(positive => more homophilous graphs use higher-entropy / less "
-              "selective attention, as the theory predicts)", flush=True)
+              "selective attention; a descriptive diagnostic, not monotone)",
+              flush=True)
 
 
 if __name__ == "__main__":

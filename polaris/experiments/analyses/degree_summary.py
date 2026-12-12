@@ -2,8 +2,8 @@
 
 For each dataset and bin (degree, or local homophily), pools the test nodes of
 the ten splits and reports the number of nodes, the accuracy of each model, and
-the difference POLARIS - POLARIS-U with a paired sign-flip permutation test whose
-unit is the split (paired_split_test.py).
+the difference POLARIS - POLARIS-U of the printed accuracies, with a paired sign-flip
+permutation test whose unit is the split (paired_split_test.py).
 
     python -m polaris.experiments.analyses.degree_summary <out_dir> > results/analyses/degree_summary.md
 """
@@ -69,7 +69,8 @@ def table(d, res, kind):
             continue
         acc = {m: 100 * c[m].mean() for m in c}
         row = [name, str(n)] + [f"{acc[m]:.1f}" for m in MODELS if m in acc]
-        row += [f"{acc['polaris'] - acc['polaris_u']:+.1f}", f"{split_sign_flip_p(np.concatenate(ids), c['polaris'], c['polaris_u']):.3f}"]
+        diff = float(f"{acc['polaris']:.1f}") - float(f"{acc['polaris_u']:.1f}")   # difference of the printed accuracies
+        row += [f"{diff:+.1f}", f"{split_sign_flip_p(np.concatenate(ids), c['polaris'], c['polaris_u']):.3f}"]
         rows.append(row)
     head = ["bin", "n", "POLARIS", "POLARIS-U", "POLARIS - POLARIS-U", "p (split permutation)"]
     lines = ["| " + " | ".join(head) + " |", "|" + "---|" * len(head)]

@@ -15,7 +15,7 @@ import numpy as np
 ROOT = Path(sys.argv[1])
 SUPP_T4 = {  # (acc, sd, ece, sd) in %, Supp. Table S4
     "POLARIS": {"Texas": (83.2, 1.6, 12.3, 1.0), "Wisconsin": (86.3, 0.8, 11.3, 1.0)},
-    "GGCN": {"Texas": (83.9, 0.7, 13.5, 0.0), "Wisconsin": (86.0, None, 10.6, 1.0)},
+    "GGCN": {"Texas": (83.9, 0.7, 13.5, 0.0), "Wisconsin": (86.0, 0.3, 10.6, 1.0)},
     "GloGNN": {"Texas": (81.3, 1.6, 14.3, 2.0), "Wisconsin": (85.8, 1.2, 11.0, 1.0)},
 }
 NEW = {"ACM-GCN+ (authors' settings)": "acmgcnp_own", "LRGNN (authors' settings)": "lrgnn_own"}

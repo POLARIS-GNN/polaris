@@ -8,7 +8,7 @@ group (default "main"):
   main     per-split large-graph baselines, LINKX and SADE-GCN (Tables 3 and 4);
            selectivity ablations (Supp. Table S8); norm bound with kappa_l <= 1
            and b = 0, and depth sweeps; ACM-GCN(+) and LRGNN (Supp. Table S4);
-           contextual SBM sweep (Supp. Table S27)
+           contextual SBM sweep (Supp. Table S26)
   uniform  learned vs uniform attention on the contextual SBMs, and two levels of
            feature signal
   dynamic  dynamic (GATv2) attention score on the real and synthetic graphs

@@ -39,6 +39,8 @@ def p(a, b):
     return "1.000" if np.allclose(x, y) else f"{wilcoxon(x, y).pvalue:.3f}"
 
 
+print("# Self-retention without lambda (lambda = 0, gate kept): learned vs uniform attention\n")
+print("Accuracy in % (10 splits; Cora: 10 seeds), paired Wilcoxon p over the splits.\n")
 print("| family | graph | full model | λ=0, learned | λ=0, uniform | learned − uniform (p) | self mass learned / uniform |")
 print("|---|---|---|---|---|---|---|")
 for fam, full, lrn, uni in [("S", "polaris", "lam0_s", "lam0_unif_s"), ("U", "polaris_u", "lam0_u", "lam0_unif_u")]:

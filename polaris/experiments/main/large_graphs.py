@@ -59,22 +59,29 @@ def main():
         h = edge_homophily(data)
         print(f"\n=== {dname} | {data.num_nodes} nodes, {ncls} classes, "
               f"h={h:.3f} | {args.splits} splits ===", flush=True)
-        print(f"{'model':<8}" + "".join(f"{m:>9}" for m in METRICS), flush=True)
+        print(f"{'model':<10}" + "".join(f"{m:>9}" for m in METRICS), flush=True)
         results = {}
         for name in MODELS:
             res = run_one(name, dname, nf, ncls, args.hidden, args.depth,
                           args.epochs, args.splits)
             results[name] = res
             cells = "".join(f"{res[k].mean():>9.3f}" for k in METRICS)
-            print(f"{name:<8}{cells}", flush=True)
-        # significance: POLARIS vs FAGCN on accuracy, paired over splits
-        a, b = results["POLARIS"]["acc"], results["FAGCN"]["acc"]
+            print(f"{name:<10}{cells}", flush=True)
+        # significance (Table 4, last column): POLARIS vs the strongest baseline,
+        # on accuracy (AUC on the binary Minesweeper), paired over the splits
+        key = "auc" if ncls == 2 else "acc"
+        base = max((m for m in MODELS if not m.startswith("POLARIS")),
+                   key=lambda m: results[m][key].mean())
+        a, b = results["POLARIS"][key], results[base][key]
         try:
             p = wilcoxon(a, b).pvalue
         except ValueError:
             p = float("nan")
-        print(f"  -> POLARIS vs FAGCN acc: mean diff {100*(a.mean()-b.mean()):+.1f}, "
+        diff = f"{a.mean() - b.mean():+.3f}" if key == "auc" else f"{100 * (a.mean() - b.mean()):+.1f}"
+        name = "accuracy" if key == "acc" else "AUC"
+        print(f"  -> POLARIS vs {base} (strongest baseline), {name}: mean diff {diff}, "
               f"Wilcoxon p={p:.4f}", flush=True)
+    print("\nGGCN and GloGNN (dense O(n^2) adjacency) run out of memory on these graphs.", flush=True)
 
 
 if __name__ == "__main__":

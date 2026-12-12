@@ -3,7 +3,6 @@ dropout 0.5, val-selected). GGCN/GloGNN = authors' official model classes at lib
 
    dataset     h         LINKX          GGCN        GloGNN      SADE-GCN         SIGMA        POLARIS-U          POLARIS
      Texas  0.11    78.6±6.2    76.8±6.5    79.2±5.9    73.2±7.7    68.6±7.2    71.6±7.9    80.8±4.9
- Wisconsin  0.20    78.6±3.3    78.2±4.2    83.7±5.1    74.5±5.5    58.6±11.6    76.1±5.4    84.5±5.1
-   Cornell  0.13    71.1±4.2    68.9±7.0    74.1±3.7    65.1±4.6    46.8±9.7    62.4±7.9    75.7±6.8
-LINKX and SADE-GCN: corrected implementations (adjacency layer lin_A / topology layer fc_a trained), as in the paper (Table 3).
-POLARIS columns: the run paired with GloGNN (wilcoxon_glognn.txt); Table 3 reports the run of small_graphs.txt.
+ Wisconsin  0.20    78.6±3.3    78.2±4.2    83.7±5.1    74.5±5.5    58.6±11.6    76.1±5.4    84.7±5.1
+   Cornell  0.13    71.1±4.2    68.9±7.0    74.1±3.7    65.1±4.6    46.8±9.7    62.4±7.9    75.9±6.6
+LINKX: adjacency layer lin_A trained; SADE-GCN: topology layer fc_a trained.

@@ -1,13 +1,13 @@
 Mechanism probe | depth 4, hidden 64, beta 0.0
 
-dataset         h   ceil      H_i  H_i/ceil    tau     acc
-Texas       0.108  0.850    0.755     0.888  2.040   0.716
-Cornell     0.131  0.830    0.716     0.862  2.049   0.624
-Wisconsin   0.196  0.934    0.849     0.909  2.015   0.761
-Actor       0.219  1.011    1.000     0.989  1.925   0.339
-Citeseer    0.736  1.142    1.137     0.996  2.017   0.691
-Pubmed      0.802  1.297    1.296     1.000  2.117   0.756
-Cora        0.810  1.412    1.406     0.996  2.054   0.805
+dataset         h   ceil      H_i  H_i/ceil    tau
+Texas       0.108  0.850    0.755     0.888  2.040
+Cornell     0.131  0.830    0.716     0.862  2.049
+Wisconsin   0.196  0.934    0.849     0.909  2.015
+Actor       0.219  1.011    1.000     0.989  1.925
+Citeseer    0.736  1.142    1.137     0.996  2.017
+Pubmed      0.802  1.297    1.296     1.000  2.117
+Cora        0.810  1.412    1.406     0.996  2.054
 
 Pearson corr( homophily h , normalised H_i/ceil ) = +0.816
-(positive => more homophilous graphs use higher-entropy / less selective attention, as the theory predicts)
+(positive => more homophilous graphs use higher-entropy / less selective attention; a descriptive diagnostic, not monotone)

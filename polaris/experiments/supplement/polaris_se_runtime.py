@@ -51,7 +51,7 @@ def cmd_polarisse(args):
     with open(out, "w") as f:
         f.write(f"POLARIS-SE ablation | depth {L}, hidden {H}, "
                 f"{args.splits} Geom-GCN splits\n\n")
-        f.write(f"{'dataset':>10}" + "".join(f"{v:>10}" for v in names) + "\n")
+        f.write(f"{'dataset':>10}" + "".join(f"{v:>11}" for v in names) + "\n")
         f.flush()
         for dn in HETERO:
             row = f"{dn:>10}"
@@ -59,9 +59,9 @@ def cmd_polarisse(args):
                 make, beta = VARIANTS[v]
                 a = acc_per_split(make, beta, dn, args.splits, args.epochs, H, L)
                 per[v].append(a.mean())
-                row += f"{a.mean()*100:>10.1f}"
+                row += f"{a.mean()*100:>11.1f}"
             f.write(row + "\n"); f.flush()
-        f.write(f"{'mean':>10}" + "".join(f"{np.mean(per[v])*100:>10.1f}"
+        f.write(f"{'mean':>10}" + "".join(f"{np.mean(per[v])*100:>11.1f}"
                                           for v in names) + "\n")
     if args.with_cora:
         # Cora has a single public split: split 0, same seeding as the other graphs.
